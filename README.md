@@ -8,3 +8,7 @@ Dieses Repository dient als Übungsprojekt für Visual Studio Code.
 - Änderungen vergleichen
 - Commits über VS Code erstellen
 - Branches verwenden
+
+## Branch-Übung
+
+Diese Änderung wurde in einem eigenen VS-Code-Branch erstellt.
